@@ -1,6 +1,6 @@
 
 server:
-  port: 9020
+  port: 9030
 
 spring:
   datasource:
