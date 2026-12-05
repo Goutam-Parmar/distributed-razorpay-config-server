@@ -13,12 +13,12 @@ spring:
             - id: payment-service
               uri: ${PAYMENT_SERVICE_URI:lb://payment-service}
               predicates:
-                - Path=/v1/orders/*, /v1/payments/*
+                - Path=/v1/orders, /v1/orders/**, /v1/payment, /v1/payment/**
 
             - id: vault-service
               uri: ${VAULT_SERVICE_URI:lb://vault-service}
               predicates:
-                - Path=/v1/vault/**
+                - Path=/v1/vaults/**
 
             - id: operations-service
               uri: ${OPERATIONS_SERVICE_URI:lb://operations-service}
