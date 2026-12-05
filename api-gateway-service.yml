@@ -25,6 +25,12 @@ spring:
               predicates:
                 - Path=/webhook/**
 
+app:
+  security:
+    public-routes:
+      - /v1/auth/**
+      - /actuator/health/**
+
 jwt:
   secret-key: asfd9asfdaoijfalkj123u4oi5jlkjf9879089089uogjvakglsdfjn8yuh
 
